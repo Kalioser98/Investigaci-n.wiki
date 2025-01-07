@@ -20,7 +20,7 @@ Se evaluaron cinco arquitecturas diferentes:
 - Tamaño de entrada: 512×512×1
 
 ## Resultados por Arquitectura (Coeficiente DICE)
-| Arquitectura    | Clase 0 | Clase 1 | Clase 2 | Clase 3 | Promedio |
+| Arquitectura    | Fondo  | Tejido Subcutáneo | Tejido Visceral | Músculo | Promedio |
 |----------------|---------|---------|---------|---------|----------|
 | U-Net++        | 0.9954  | 0.9561  | 0.8716  | 0.9809  | 0.9510   |
 | ResNet         | 0.9950  | 0.9439  | 0.8119  | 0.9663  | 0.9293   |
@@ -28,9 +28,11 @@ Se evaluaron cinco arquitecturas diferentes:
 | SegNet         | 0.9915  | 0.9456  | 0.8322  | 0.9615  | 0.9327   |
 | Residual U-Net | 0.9958  | 0.9593  | 0.8710  | 0.9799  | 0.9515   |
 
+![image](https://github.com/user-attachments/assets/3799f09b-73c7-44b0-80d2-55f0798ed3ed)
+
 ## Principales Conclusiones
 1. La Residual U-Net y U-Net++ mostraron el mejor rendimiento global con DICE promedio de 0.9515 y 0.9510 respectivamente.
-2. La Clase 2 presentó el mayor desafío para todas las arquitecturas, con puntuaciones entre 0.81 y 0.87.
+2. La segmentación del tejido visceral presentó el mayor desafío para todas las arquitecturas, con puntuaciones entre 0.81 y 0.87.
 3. El modelo muestra alta efectividad en la zona abdominal pero requiere adaptaciones para su uso en otras regiones corporales.
 4. Los resultados confirman el potencial de estas arquitecturas para implementación en entornos clínicos donde la precisión es fundamental.
 
@@ -40,7 +42,7 @@ Se evaluaron cinco arquitecturas diferentes:
 - Requiere adaptaciones específicas para su uso en diferentes regiones anatómicas
 
 ## Trabajo Futuro
-- Optimizar el rendimiento en la Clase 2 
+- Optimizar el rendimiento en la segmentación del tejido visceral
 - Explorar la aplicabilidad en otras regiones corporales
 - Realizar validaciones adicionales con expertos en salud
 - Evaluar la capacidad de generalización con datasets externos
